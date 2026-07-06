@@ -34,7 +34,6 @@ Image fundamentals (pixel values, channels, shape), image filtering (grayscale, 
 
 ## 📂 Contents
 - `allassignments.ipynb` — consolidated notebook containing all internship assignments
-- `AI_Cloud_Computing_Internship_Assignments.pdf` — organized writeup of every assignment with code and explanations
 
 ## 🏢 About the Internship
 Completed as part of a structured AI & Cloud Computing internship program, combining theoretical learning with hands-on projects across the full ML/AI pipeline — from data preprocessing through model deployment. See my [flower-classifier](https://github.com/katwilson252-boop/flower-classifier) repo for a standalone deployed project from this period.
